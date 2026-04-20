@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#fff1e7",
+                        "on-surface": "#2c1601",
+                        "surface-container-highest": "#ffdcbe",
+                        "on-primary-fixed-variant": "#6e381b",
+                        "tertiary-container": "#b3b3b3",
+                        "primary-fixed": "#ffdbcb",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-dim": "#fed2ab",
+                        "on-secondary-fixed": "#2c1601",
+                        "on-background": "#2c1601",
+                        "primary-fixed-dim": "#ffb691",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#8a4f2f",
+                        "secondary-container": "#fed2ab",
+                        "inverse-on-surface": "#ffeee1",
+                        "primary-container": "#eda27c",
+                        "secondary-fixed-dim": "#e9bf98",
+                        "on-primary-fixed": "#341100",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#454545",
+                        "surface-container": "#ffeada",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#785839",
+                        "surface-container-high": "#ffe3cc",
+                        "on-secondary-fixed-variant": "#5e4123",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#ffdcbe",
+                        "on-secondary-container": "#795939",
+                        "inverse-surface": "#442b0f",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-surface-variant": "#53443d",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "outline-variant": "#d8c2b9",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#6c3719",
+                        "outline": "#85736b",
+                        "background": "#fff8f5",
+                        "inverse-primary": "#ffb691",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdcbe",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5e5e5e",
+                        "surface": "#fff8f5",
+                        "surface-bright": "#fff8f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fff8f5]/80 dark:bg-stone-950/80 backdrop-blur-md border-b border-[#2c1601]/5">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold text-[#2c1601] dark:text-[#fff8f5]">
+                Settantatre
+            </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-sans tracking-wide uppercase text-xs text-[#8a4f2f] dark:text-[#eda27c] border-b-2 border-[#8a4f2f] pb-1 hover:text-[#8a4f2f] transition-colors duration-300" href="#">Home</a>
+<a class="font-sans tracking-wide uppercase text-xs text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300" href="#menu">Menu</a>
+<a class="font-sans tracking-wide uppercase text-xs text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300" href="#about">About</a>
+<a class="font-sans tracking-wide uppercase text-xs text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300" href="#locations">Locations</a>
+<a class="font-sans tracking-wide uppercase text-xs text-[#2c1601]/70 dark:text-[#fff8f5]/70 hover:text-[#8a4f2f] transition-colors duration-300" href="#">Shop</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-xl font-sans text-xs tracking-widest uppercase font-bold transition-all duration-300 hover:opacity-90 shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)]">
+                Order Online
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center px-8 md:px-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover brightness-[0.85] scale-105" data-alt="Close-up of artisan handmade tagliatelle pasta dusted with flour on a dark marble kitchen island with dramatic warm evening lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNNxhtcBqsTq5r404xnMkyG6EWr3FnPNzyfoh4b1rpykcMt5DOdALm0UsCoyQuvB5nOxzlVWEvHYkLCNPyDz8qnzU1MzQPW9r90SDF6CWZjIa7qiR6dXg6TwUW4Gv6XWi9KA4NStj_s8EgE_-Qv60EF-Z1RSdQaQzk8jLojnql6VOxGAHFt9Ai1qI1zuw4eNl5jNbKaURtWBR0UsKSq9XFTrYOb9zdmexOiAxf4R7gZF2jdICoaN_jxGn4PHCbaV_LfsaW_XWBM50"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<h1 class="text-6xl md:text-8xl font-serif italic text-white leading-tight -tracking-[0.03em] mb-8">
+                    Crafted by Hand,<br/>Served with Soul.
+                </h1>
+<p class="text-xl md:text-2xl text-white/90 max-w-xl font-light leading-relaxed mb-10">
+                    Settantatre is a boutique sanctuary dedicated to the timeless art of flour and water. Experience the true rhythm of the Italian kitchen.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-on-primary px-8 py-5 rounded-xl font-sans text-sm tracking-widest uppercase font-bold transition-all hover:scale-105 shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)] text-center" href="#menu">
+                        Explore the Menu
+                    </a>
+<a class="bg-surface/10 backdrop-blur-md text-white border border-white/30 px-8 py-5 rounded-xl font-sans text-sm tracking-widest uppercase font-bold transition-all hover:bg-white/20 text-center" href="#locations">
+                        Our Locations
+                    </a>
+</div>
+</div>
+</section>
+<!-- Our Story Section (Asymmetrical Editorial) -->
+<section class="py-32 bg-background" id="about">
+<div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img alt="" class="w-full h-full object-cover" data-alt="An elderly Italian chef with floured hands carefully shaping orecchiette pasta on a rustic wooden table in a sunlit kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9-OP73qtN0e90IcGl_1K8va0FRutNkRIk5jRXCbFxe32XdvBs7E-IhsvzMvWRE8E_0M8W1MoWnFqLvSVzmAg56UK1eKH2NX8RapOTfRAxrWH7OKzUJa65LXVvxD6sUBwt8LX5xzc9gLQXv0mKcz3FvHgD4nr_aS1sQRrAjvSk0DPzhADJocomdT2is6U3b_5FWuu_DwHvRrYYotBL80g1_wKG0OErpGDaJ-JDtoP9nJChXzCmGGXF0MpNZXd8qSdnlGYqxk_P0E0"/>
+</div>
+<div class="absolute -bottom-12 -right-8 w-64 h-64 bg-surface-container-highest rounded-xl p-8 hidden md:flex flex-col justify-end">
+<span class="font-serif italic text-4xl text-primary mb-2">73% Hydration</span>
+<p class="text-on-surface-variant text-sm font-medium">The secret to our signature sourdough crust and pasta texture.</p>
+</div>
+</div>
+<div class="lg:col-span-5 lg:pl-12">
+<span class="text-primary font-sans tracking-[0.2em] uppercase text-xs font-extrabold mb-6 block">Our Heritage</span>
+<h2 class="text-4xl md:text-5xl font-serif text-on-surface leading-tight mb-8 italic">The Philosophy of Seventy-Three</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-6">
+                        Settantatre represents the perfect balance of elements. Named after the optimal 73% hydration level required for our signature sourdough and fresh pasta doughs, we celebrate the science and soul of Italian alchemy.
+                    </p>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-10">
+                        From our slow-fermented crusts to our bronze-die extruded shapes, every element at Settantatre is treated with the editorial precision of a master craftsman and the warmth of a family table.
+                    </p>
+<a class="text-primary font-sans text-sm font-bold tracking-widest uppercase flex items-center gap-2 group" href="#">
+                        Discover Our Philosophy
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Featured Dishes (Bento Grid Style) -->
+<section class="py-32 bg-surface-container-low" id="menu">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="text-primary font-sans tracking-[0.2em] uppercase text-xs font-extrabold mb-4 block">Signature Selection</span>
+<h2 class="text-5xl font-serif text-on-surface italic">Settantatre Classics</h2>
+</div>
+<button class="hidden md:block bg-surface-container-highest px-6 py-4 rounded-xl text-primary font-sans text-xs tracking-widest uppercase font-bold transition-all hover:bg-surface-variant">
+                        View Full Menu
+                    </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Featured Dish 1 -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl aspect-video md:aspect-auto">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exquisite plate of fresh rigatoni with rich tomato sauce and basil on a rustic ceramic plate, soft focus background of a warm dining room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKDGPHpuSigvlGWQYDS742GNuDD3Qya78obOuQSb3PZED34qsOhgiidoOMDZH_nK2CUlpa_cFRgn9aMSv_t7Qz-jzPMzjeDtTkG5m-cgizEfttIQX9QNa7V1tI41V1BPynq3WqGJmYThMcQUokLhtITweVKyeE1KcKq-JI5OwH1Anist3cEGUsyrvFIiX9stDMlW02I1CRo_zbh_kgoMf0iHtkZl6_wTnO4AiUYGf1laSy-GLiWZ2xboUK5aPIgleyDz47BC0qWMI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12 w-full flex justify-between items-end">
+<div>
+<h3 class="text-3xl font-serif italic text-white mb-2">Wild Boar Pappardelle</h3>
+<p class="text-white/80 max-w-md font-light">12-hour braised Tuscan ragù, hand-cut egg ribbons, and shaved aged pecorino.</p>
+</div>
+<span class="bg-primary-container/80 backdrop-blur-md px-4 py-2 rounded-lg font-serif text-on-primary-container text-xl">$28</span>
+</div>
+</div>
+<!-- Featured Dish 2 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl aspect-square md:aspect-auto">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artisanal ravioli being dusted with truffle shavings, golden lighting, macro shot highlighting texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_Rt4G0f5Xg0v-UrVMVArjcv1LMRnlhbix-8E1GeEKrA1sskYDYpeUm89O7loSBlhrFywo8Tjhtxja1rW4HFOcxDDeKU-Hh7BwMkFqtuLCahDACA1kmJAjkV1C83efMG9hSPuMlPZgSIEdrae1ik-kZzYJkunAg11XNRYh4TmY-X5RVCE9FnozK_p_pZ6SW-o0WqIy95koK9NgL_pZsMD0-7BYmotIp2ISASr-5KA0XzoMB12brDFZXvSprYQ9BCBOF4K3N98ha0c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-2xl font-serif italic text-white mb-2">Burrata Tortelloni</h3>
+<p class="text-white/80 text-sm font-light">Creamy heart of burrata, brown butter, and toasted sage leaves.</p>
+</div>
+</div>
+<!-- Featured Dish 3 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl aspect-square md:aspect-auto">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up of golden strands of handmade spaghetti being lifted by a fork, carbonara style with pancetta shards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArVS_c6ShbMiXRuzmG-dY9E9YXQT5eIpQ0uoTC0fQwoj2DLFE8ClV7psLPxh5r9e8maf-AK9eJLsPKtDEOot_3YoRPWoPD6HGyy35i-nQLndeFfv58V5h1i1clnc54HajI2ZIhPsBswEh5tGW7neWWkIIwxf-aCMO8tazJfLIZ3UgE6-kTr2Eo0vaRzCWvEWaufJ2ZM6TnWh4F-7XqMUEEiLysYL7HMkNTgiYxNjHttrGJAklwmM1csD3I0yAJsbHbN7_Ctlq8IDU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="text-2xl font-serif italic text-white mb-2">Tonnarelli Cacio e Pepe</h3>
+<p class="text-white/80 text-sm font-light">Hand-pressed pasta with toasted Sarawak peppercorns and Pecorino Fulvi.</p>
+</div>
+</div>
+<!-- Featured Dish 4 -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl aspect-video md:aspect-auto">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Table setting with multiple small plates of pasta, glasses of wine, and warm bread in a dimly lit, cozy bistro environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqzune4_vMWZ6NWcHbGWIrJCnvZNI5MU0_WhzByvGVhmgy1-4L7J4-VbwwMzTCKrFZN3VqjQ8IoyT_NxrIBbAkYSKq8AVV5zDiOME379xG7Eewbyy_q3UKZk9smyu61xMeA4z2m1qTBIHYuphEPKI3GJIIwb2zpSLr7EEThRhhN4WHMgWW1gJ-yExtL6TrePL7IG-GO5UVi1xJ0AuAHwnjC_5PHaLMZwqqfNEFFelqBIDlKrVkFzKZIZ_9ZpgGhz1z6j19J-2YXjs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12">
+<h3 class="text-3xl font-serif italic text-white mb-2">The Sourdough Series</h3>
+<p class="text-white/80 max-w-md font-light">Our 73% hydration sourdough pizzas, wood-fired with fermented honey and spicy 'nduja.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 bg-background overflow-hidden relative" id="locations">
+<div class="max-w-4xl mx-auto text-center px-8 relative z-10">
+<span class="text-primary font-sans tracking-[0.2em] uppercase text-xs font-extrabold mb-6 block">Join Us</span>
+<h2 class="text-5xl md:text-7xl font-serif text-on-surface mb-8 italic">Experience the Settantatre Hearth</h2>
+<p class="text-on-surface-variant text-xl leading-relaxed mb-12 max-w-2xl mx-auto">
+                    Whether it's a quiet Tuesday dinner or a celebratory feast, our doors are open in the heart of the city and beyond.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-primary text-on-primary px-10 py-6 rounded-xl font-sans text-sm tracking-widest uppercase font-bold transition-all hover:shadow-xl shadow-[inset_0_2px_4px_rgba(0,0,0,0.1)]">
+                        Order for Delivery
+                    </button>
+<button class="bg-surface-container-highest text-primary px-10 py-6 rounded-xl font-sans text-sm tracking-widest uppercase font-bold transition-all hover:bg-surface-variant">
+                        View Our Locations
+                    </button>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -left-20 top-1/2 -translate-y-1/2 opacity-10">
+<span class="font-serif italic text-[20rem] text-primary select-none">Pasta</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fff1e7] dark:bg-stone-900 border-t border-[#2c1601]/5">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="font-serif text-xl text-[#2c1601] dark:text-[#fff8f5]">Settantatre</div>
+<p class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5]">© 2024 Settantatre. Crafted for the love of the 73rd element.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Privacy Policy</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Terms of Service</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Sourcing</a>
+<a class="font-sans text-sm tracking-tight text-[#2c1601] dark:text-[#fff8f5] opacity-60 hover:opacity-100 underline decoration-[#eda27c] underline-offset-4 transition-all duration-200" href="#">Join the Team</a>
+</div>
+<div class="flex gap-6">
+<a class="text-[#8a4f2f] hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="text-[#8a4f2f] hover:scale-110 transition-transform" href="#locations">
+<span class="material-symbols-outlined">location_on</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
